@@ -1,0 +1,24 @@
+# Compiled files
+*.o
+*.out
+*.elf
+*.hex
+*.map
+*.obj
+*.bin
+*.d
+
+# Build directories
+Debug/
+Release/
+build/
+
+# IDE files
+.idea/
+.vscode/
+.metadata/
+
+# Temporary files
+*.log
+*.tmp
+*~
